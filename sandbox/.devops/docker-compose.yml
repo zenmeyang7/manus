@@ -1,0 +1,12 @@
+services:
+  manus:
+    build:
+      context: ../
+      dockerfile: .devops/Dockerfile
+    volumes:
+      - ../:/sandbox
+    ports:
+      - "2222:22" #本地2222映射到容器SSH 22
+      - "8080:8080"
+    container_name: manus_dev
+    restart: always

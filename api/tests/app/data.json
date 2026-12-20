@@ -1,0 +1,1 @@
+{"task_id":"T001","category":"normal","input":"读取sales.csv","attachments":"sales.py","expected_behavior":["调用文件工具，读取CSV","计算销售额总额","生成报告文件"],"expected_output":{},"assertions":{"file_exists":"report.md","contains":["总销售额"]}}

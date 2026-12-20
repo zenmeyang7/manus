@@ -1,0 +1,14 @@
+llm_config:
+  base_url: https://api.deepseek.com/v1
+  api_key: ""
+  model_name: deepseek-flash
+  temperature: 0.6
+  max_tokens: 8192
+agent_config:
+  max_iteration: 100
+  max_retries: 5
+  max_search_results: 10
+mcp_config:
+  mcpServers: {}
+a2a_config:
+  a2a_servers: []

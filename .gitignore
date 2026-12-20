@@ -1,0 +1,20 @@
+# 密钥与环境变量
+.env
+.env.*
+
+# Python
+__pycache__/
+*.py[oc]
+.venv/
+.pytest_cache/
+
+# Node
+node_modules/
+.next/
+*.tsbuildinfo
+next-env.d.ts
+
+# 其他
+.workbuddy/
+*.log
+*.logw
